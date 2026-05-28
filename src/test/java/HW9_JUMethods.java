@@ -12,7 +12,6 @@ public class HW9_JUMethods {
                 || s1.isBlank() || s2.isBlank())
         return 0;
 
-
     int num1 = Integer.parseInt(s1);
     int num2 = Integer.parseInt(s2);
 
