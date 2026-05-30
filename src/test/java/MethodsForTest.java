@@ -34,9 +34,21 @@ strArray-> ["hello"]["bye"]["money"]["happy"]["life"]
             int[] array,
             int indexFirst,
             int indexSecond){
-        return null;
-    }
+        if (array == null || array.length == 0
+        || indexFirst < 0 || indexSecond < 0
+                || indexSecond >= array.length || indexFirst>=array.length)
 
+        return null;
+        if (array[indexFirst]==Integer.MAX_VALUE && array[indexSecond]>0)
+            return null;
+        if  (array[indexSecond]==Integer.MAX_VALUE && array[indexFirst]>0)
+            return null;
+        if  (array[indexFirst]==Integer.MIN_VALUE && array[indexSecond]<0)
+            return null;
+        if  (array[indexSecond]==Integer.MIN_VALUE && array[indexFirst]<0)
+            return null;
+        return array[indexFirst] + array[indexSecond];
+    }
 }
 
 /*
