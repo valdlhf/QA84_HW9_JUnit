@@ -28,7 +28,6 @@ public class HW_10_Main {
             String res34 = HW_10.concatStrs(ar3, ar4, 2, 1);
             assertNull(res34);
 
-
             String[] ar7 = {"hello", "bye", "money", "happy"};
             String[] ar8 = {"yes", "no", "maybe"};
             String res78 = HW_10.concatStrs(ar7, ar8, 8, 1);
